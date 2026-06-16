@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Hospital Management</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body onload="checkAuth(); loadDashboard();">
+    <div class="page-container">
+        <header class="header">
+            <h1>🏥 Hospital Management Dashboard</h1>
+            <div class="header-right">
+                <a href="add-employee.html" class="btn-add">+ Add Employee</a>
+                <a href="active-employees.html" class="btn-back">View All Employees</a>
+
+                <div class="dashboard-actions">
+    <button id="applyLeaveBtn" class="btn-primary" onclick="openApplyLeave()">
+        Apply for Leave
+    </button>
+</div>
+
+
+
+                
+                <button onclick="logout()" class="btn-archive">Logout</button>
+            </div>
+        </header>
+
+
+        <div class="content">
+            <h2 style="color: #2d3748; margin-bottom: 20px;">Departments</h2>
+
+            
+            <div id="departmentGrid" class="department-grid">
+
+                
+                
+
+
+                <!-- Department cards will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
